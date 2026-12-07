@@ -1,0 +1,27 @@
+PASE 4.0 — versión para exposición de IHC
+========================================
+1. Extrae el archivo ZIP.
+2. Abre la carpeta PASE4.0 en Visual Studio Code.
+3. Abre index.html en Chrome/Edge o ejecuta la extensión Live Server.
+4. En el menú elige "Dashboard demo"; también puedes abrir dashboard.html directamente.
+
+El panel contiene: panorama general, ventas y ganancias, accesos/asistencia,
+hardware RFID/NFC, evaluación de la Unidad 5 de IHC y gestión de instituciones.
+
+Funciona sin Internet, con HTML, CSS, JavaScript y gráficos SVG locales.
+Los datos de ventas, costos, accesos, métricas de IHC e instituciones son
+simulados y no representan resultados medidos. El simulador RFID no se conecta
+a ningún lector, puerta ni base de datos. El dashboard es una demostración
+pública de datos ficticios, no un área segura de administración real.
+
+La portada, catálogo, carrito de demostración y acceso administrativo de la
+copia PASE4.0 se conservan. El nuevo dashboard se abre directamente para
+facilitar la exposición. El archivo acceso.html conserva el login de prueba
+(admin / pase2026), que no ofrece autenticación de producción.
+
+El botón de exportación genera archivos CSV con los datos simulados del filtro.
+No se modificó ni publicó la página proyectopase.site. Antes de instalar en
+un servidor real, el administrador debe revisar e integrar el código con
+su backend seguro y datos autorizados.
+
+Identidad revisada: negro y dorado, con la tarjeta y el logo extraídos de la captura de PASE proporcionada por el equipo.
